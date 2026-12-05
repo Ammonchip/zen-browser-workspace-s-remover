@@ -1,0 +1,26 @@
+/* Zen Browser: Remove "S" from spaces on sidebar, above the "+" icon */
+/* This targets the workspace indicator that shows the current space name */
+
+@namespace url(http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xhtml);
+
+@media all {
+    /* Hide the workspace indicator "S" above the + icon in sidebar */
+    .zen-current-workspace-indicator {
+        display: none !important;
+    }
+    
+    /* Also hide the workspace name text that may appear */
+    .zen-current-workspace-indicator-name {
+        display: none !important;
+    }
+    
+    /* Target the container vbox version too */
+    vbox.zen-workspace-tabs-section.zen-current-workspace-indicator {
+        display: none !important;
+    }
+    
+    /* Ensure the space above the + icon is removed */
+    #zen-workspaces-button {
+        display: none !important;
+    }
+}
